@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+<defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}</style></defs>
+
+  <rect x="20" y="24" width="320" height="172" rx="20" fill="#FCE8F3"/>
+  <rect x="40" y="40" width="120" height="110" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="52" y="52" width="96" height="8" rx="2" fill="#4A4550"/>
+  <rect x="52" y="64" width="70" height="8" rx="2" fill="#4A4550"/>
+  <rect x="52" y="76" width="80" height="8" rx="2" fill="#4A4550"/>
+  <rect x="52" y="88" width="60" height="8" rx="2" fill="#4A4550"/>
+  <line x1="160" y1="95" x2="185" y2="95" stroke="#000" stroke-width="2"/>
+  <polygon points="185,87 200,95 185,103" fill="#000"/>
+  <rect x="200" y="40" width="120" height="110" rx="14" fill="#C6FF33" stroke="#000" stroke-width="2"/>
+  <text x="216" y="58" class="t">PDF</text>
+  <rect x="216" y="68" width="88" height="8" rx="2" fill="#000"/>
+  <rect x="216" y="82" width="60" height="8" rx="2" fill="#000"/>
+  <rect x="216" y="94" width="70" height="8" rx="2" fill="#000"/>
+  <rect x="216" y="106" width="50" height="8" rx="2" fill="#000"/>
+  <rect x="40" y="40" width="120" height="110" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="52" y="52" width="96" height="8" rx="2" fill="#4A4550"/>
+  <rect x="52" y="64" width="70" height="8" rx="2" fill="#4A4550"/>
+  <rect x="52" y="76" width="80" height="8" rx="2" fill="#4A4550"/>
+  <rect x="52" y="88" width="60" height="8" rx="2" fill="#4A4550"/>
+  <line x1="160" y1="150" x2="185" y2="150" stroke="#000" stroke-width="2"/>
+  <polygon points="185,142 200,150 185,158" fill="#000"/>
+  <rect x="200" y="40" width="120" height="110" rx="14" fill="#C6FF33" stroke="#000" stroke-width="2"/>
+  <text x="216" y="58" class="t">XLSX</text>
+  <rect x="216" y="68" width="88" height="8" rx="2" fill="#000"/>
+  <rect x="216" y="82" width="60" height="8" rx="2" fill="#000"/>
+  <rect x="216" y="94" width="70" height="8" rx="2" fill="#000"/>
+  <rect x="216" y="106" width="50" height="8" rx="2" fill="#000"/>
+
+</svg>

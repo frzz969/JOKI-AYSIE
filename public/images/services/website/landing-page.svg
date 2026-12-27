@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+  <defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}.m{font:700 10px monospace;fill:#000}</style></defs>
+
+  <rect x="24" y="26" width="200" height="168" rx="22" fill="#E6F2FF"/>
+  <circle cx="320" cy="170" r="6" fill="#C6FF33"/>
+  <rect x="50" y="42" width="220" height="146" rx="10" fill="#000" opacity="0.12"/><rect x="46" y="38" width="220" height="146" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="46" y="38" width="220" height="20" rx="10" fill="#F7F6FA"/><rect x="46" y="50" width="220" height="8" fill="#F7F6FA"/>
+  <circle cx="60" cy="48" r="3" fill="#7D39EB"/><rect x="210" y="44" width="44" height="10" rx="5" fill="#C6FF33" stroke="#000" stroke-width="1"/>
+  <rect x="64" y="74" width="96" height="14" rx="4" fill="#000" /><rect x="64" y="94" width="120" height="6" rx="2" fill="#4A4550" /><rect x="64" y="106" width="100" height="6" rx="2" fill="#4A4550" />
+  <rect x="64" y="124" width="62" height="26" rx="7" fill="#7D39EB" stroke="#000" stroke-width="1.5"/><text x="95" y="141" text-anchor="middle" class="w" >Mulai</text>
+  <rect x="134" y="124" width="50" height="26" rx="7" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="159" y="141" text-anchor="middle" class="t" >Info</text>
+  <rect x="200" y="72" width="50" height="78" rx="8" fill="#C6FF33" stroke="#000" stroke-width="1.5"/>
+  <circle cx="225" cy="98" r="14" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <rect x="208" y="122" width="34" height="18" rx="4" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <rect x="64" y="162" width="54" height="10" rx="3" fill="#E6F2FF" stroke="#000" stroke-width="1"/><rect x="126" y="162" width="54" height="10" rx="3" fill="#E6F2FF" stroke="#000" stroke-width="1"/><rect x="188" y="162" width="54" height="10" rx="3" fill="#E6F2FF" stroke="#000" stroke-width="1"/>
+  <text x="91" y="170" text-anchor="middle" class="s" >Fitur 1</text><text x="153" y="170" text-anchor="middle" class="s" >Fitur 2</text><text x="215" y="170" text-anchor="middle" class="s" >Fitur 3</text>
+
+</svg>

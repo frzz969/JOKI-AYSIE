@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+<defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}</style></defs>
+
+  <rect x="20" y="24" width="320" height="172" rx="20" fill="#E7F8EE"/>
+  <rect x="40" y="40" width="110" height="110" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="52" y="52" width="86" height="8" rx="2" fill="#4A4550"/>
+  <rect x="52" y="64" width="60" height="8" rx="2" fill="#4A4550"/>
+  <rect x="52" y="76" width="70" height="8" rx="2" fill="#4A4550"/>
+  <rect x="52" y="88" width="50" height="8" rx="2" fill="#4A4550"/>
+  <rect x="160" y="40" width="110" height="110" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="172" y="52" width="86" height="8" rx="2" fill="#4A4550"/>
+  <rect x="172" y="64" width="60" height="8" rx="2" fill="#4A4550"/>
+  <rect x="172" y="76" width="70" height="8" rx="2" fill="#4A4550"/>
+  <rect x="172" y="88" width="50" height="8" rx="2" fill="#4A4550"/>
+  <rect x="280" y="40" width="40" height="110" rx="8" fill="#C6FF33" stroke="#000" stroke-width="2"/>
+  <text x="292" y="100" class="t" text-anchor="middle">A</text>
+
+</svg>

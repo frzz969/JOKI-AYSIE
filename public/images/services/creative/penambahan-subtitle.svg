@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+  <defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}.m{font:700 10px monospace;fill:#000}</style></defs>
+
+  <rect x="24" y="30" width="210" height="160" rx="20" fill="#F0FAD2"/>
+  <circle cx="316" cy="52" r="5" fill="#7D39EB"/>
+  <rect x="52" y="50" width="220" height="128" rx="10" fill="#000" opacity="0.12"/><rect x="48" y="46" width="220" height="128" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="48" y="46" width="220" height="84" rx="10" fill="#7D39EB"/><rect x="48" y="120" width="220" height="10" fill="#7D39EB"/>
+  <circle cx="158" cy="88" r="20" fill="#000" opacity=".18" stroke="#C6FF33" stroke-width="2"/>
+  <polygon points="153,80 167,88 153,96" fill="#fff"/>
+  <rect x="86" y="136" width="144" height="26" rx="6" fill="#000"/>
+  <text x="158" y="153" text-anchor="middle" class="w" >Teks subtitle tampil di sini</text>
+  <rect x="290" y="88" width="56" height="56" rx="10" fill="#000" opacity="0.12"/><rect x="286" y="84" width="56" height="56" rx="10" fill="#C6FF33" stroke="#000" stroke-width="2"/>
+  <text x="314" y="118" text-anchor="middle" class="t" >CC</text>
+  <path d="M300 104h10M300 110h10" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  <rect x="70" y="184" width="60" height="16" rx="8" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="100" y="195" text-anchor="middle" class="s" >ID</text>
+  <rect x="136" y="184" width="60" height="16" rx="8" fill="#7D39EB" stroke="#000" stroke-width="1.5"/><text x="166" y="195" text-anchor="middle" class="s" fill="#fff">EN</text>
+  <rect x="202" y="184" width="70" height="16" rx="8" fill="#fff" stroke="#000" stroke-width="1.5"/><text x="237" y="195" text-anchor="middle" class="s" >auto sync</text>
+
+</svg>

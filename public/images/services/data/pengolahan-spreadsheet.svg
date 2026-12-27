@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+<defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}</style></defs>
+
+  <rect x="20" y="24" width="320" height="172" rx="20" fill="#FCE8F3"/>
+  <rect x="40" y="40" width="280" height="130" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="40" y="40" width="280" height="24" rx="10" fill="#7D39EB"/>
+  <text x="60" y="56" class="t">SHEET</text>
+  <rect x="48" y="64" width="24" height="8" rx="2" fill="#C6FF33"/>
+  <rect x="76" y="64" width="24" height="8" rx="2" fill="#4A4550"/>
+  <rect x="104" y="64" width="24" height="8" rx="2" fill="#4A4550"/>
+  <rect x="132" y="64" width="24" height="8" rx="2" fill="#4A4550"/>
+  <rect x="168" y="64" width="24" height="8" rx="2" fill="#4A4550"/>
+  <rect x="204" y="64" width="24" height="8" rx="2" fill="#4A4550"/>
+  <line x1="48" y1="84" x2="328" y2="84" stroke="#000" stroke-width="1.5"/>
+  <line x1="48" y1="100" x2="328" y2="100" stroke="#000" stroke-width="1.5"/>
+  <line x1="48" y1="116" x2="328" y2="116" stroke="#000" stroke-width="1.5"/>
+  <line x1="200" y1="64" x2="200" y2="190" stroke="#C6FF33" stroke-width="4" stroke-dasharray="4 3"/>
+  <polygon points="40,132 200,132 200,148 40,148" fill="#F0FAD2"/>
+  <rect x="210" y="132" width="90" height="26" rx="6" fill="#C6FF33" stroke="#000" stroke-width="2"/>
+  <rect x="290" y="132" width="70" height="26" rx="6" fill="#7D39EB"/>
+  <text x="320" y="150" class="w" text-anchor="middle">+</text>
+
+</svg>

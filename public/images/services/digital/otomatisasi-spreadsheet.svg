@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+<defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}</style></defs>
+
+  <rect x="20" y="24" width="320" height="172" rx="20" fill="#FFF7E0"/>
+  <rect x="60" y="44" width="60" height="40" rx="10" fill="#C6FF33" stroke="#000" stroke-width="2"/>
+  <text x="90" y="64" class="t" text-anchor="middle">START</text>
+  <line x1="124" y1="64" x2="160" y2="64" stroke="#000" stroke-width="2"/>
+  <rect x="160" y="44" width="60" height="40" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="190" y="64" class="t" text-anchor="middle">PROSES</text>
+  <line x1="224" y1="64" x2="260" y2="64" stroke="#000" stroke-width="2"/>
+  <rect x="260" y="44" width="80" height="56" rx="10" fill="#7D39EB" stroke="#000" stroke-width="2"/>
+  <text x="300" y="64" class="w" text-anchor="middle">HASIL</text>
+  <rect x="60" y="120" width="60" height="40" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="160" y="120" width="60" height="40" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="260" y="120" width="80" height="56" rx="10" fill="#7D39EB" stroke="#000" stroke-width="2"/>
+  <line x1="124" y1="140" x2="160" y2="140" stroke="#000" stroke-width="2"/>
+  <line x1="224" y1="140" x2="260" y2="140" stroke="#000" stroke-width="2"/>
+
+</svg>

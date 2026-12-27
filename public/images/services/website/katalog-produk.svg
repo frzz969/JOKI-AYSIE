@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+  <defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}.m{font:700 10px monospace;fill:#000}</style></defs>
+
+  <rect x="150" y="22" width="188" height="176" rx="22" fill="#E6F2FF"/>
+  <circle cx="40" cy="48" r="5" fill="#C6FF33"/>
+  <rect x="34" y="44" width="236" height="150" rx="10" fill="#000" opacity="0.12"/><rect x="30" y="40" width="236" height="150" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="30" y="40" width="236" height="24" rx="10" fill="#000"/><rect x="30" y="54" width="236" height="10" fill="#000"/>
+  <text x="50" y="57"  class="w" >Katalog Produk</text>
+  <circle cx="246" cy="52" r="8" fill="#C6FF33" stroke="#000" stroke-width="1"/><text x="246" y="55" text-anchor="middle" font-family="Arial" font-size="8" font-weight="700">3</text>
+  <rect x="46" y="78" width="56" height="58" rx="8" fill="#F7F6FA" stroke="#000" stroke-width="1.2"/><rect x="54" y="86" width="40" height="24" rx="5" fill="#E6F2FF" stroke="#000" stroke-width="1"/><rect x="54" y="118" width="34" height="5" rx="2" fill="#000" /><rect x="54" y="126" width="24" height="5" rx="2" fill="#7D39EB" /><rect x="114" y="78" width="56" height="58" rx="8" fill="#F7F6FA" stroke="#000" stroke-width="1.2"/><rect x="122" y="86" width="40" height="24" rx="5" fill="#C6FF33" stroke="#000" stroke-width="1"/><rect x="122" y="118" width="34" height="5" rx="2" fill="#000" /><rect x="122" y="126" width="24" height="5" rx="2" fill="#7D39EB" /><rect x="182" y="78" width="56" height="58" rx="8" fill="#F7F6FA" stroke="#000" stroke-width="1.2"/><rect x="190" y="86" width="40" height="24" rx="5" fill="#7D39EB" stroke="#000" stroke-width="1"/><rect x="190" y="118" width="34" height="5" rx="2" fill="#000" /><rect x="190" y="126" width="24" height="5" rx="2" fill="#7D39EB" />
+  <rect x="46" y="144" width="56" height="18" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/><text x="74" y="156" text-anchor="middle" class="s" >Pesan</text><rect x="114" y="144" width="56" height="18" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/><text x="142" y="156" text-anchor="middle" class="s" >Pesan</text><rect x="182" y="144" width="56" height="18" rx="6" fill="#fff" stroke="#000" stroke-width="1.2"/><text x="210" y="156" text-anchor="middle" class="s" >Pesan</text>
+  <rect x="276" y="96" width="64" height="84" rx="10" fill="#C6FF33" stroke="#000" stroke-width="2"/>
+  <text x="308" y="118" text-anchor="middle" class="s" >Order</text><text x="308" y="132" text-anchor="middle" class="s" >via WA</text>
+  <path d="M296 150h24" stroke="#000" stroke-width="2" stroke-linecap="round"/><path d="M314 144l6 6-6 6" stroke="#000" stroke-width="2" fill="none"/>
+
+</svg>

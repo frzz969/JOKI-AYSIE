@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+  <defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}.m{font:700 10px monospace;fill:#000}</style></defs>
+
+  <rect x="18" y="24" width="200" height="172" rx="22" fill="#E6F2FF"/>
+  <circle cx="318" cy="44" r="5" fill="#C6FF33"/>
+  <rect x="44" y="48" width="210" height="132" rx="10" fill="#000" opacity="0.12"/><rect x="40" y="44" width="210" height="132" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="40" y="44" width="210" height="22" rx="10" fill="#000"/><rect x="40" y="56" width="210" height="10" fill="#000"/>
+  <circle cx="54" cy="55" r="3.5" fill="#C6FF33"/><circle cx="66" cy="55" r="3.5" fill="#7D39EB"/><circle cx="78" cy="55" r="3.5" fill="#fff"/>
+  <circle cx="82" cy="96" r="18" fill="#C6FF33" stroke="#000" stroke-width="1.8"/>
+  <circle cx="82" cy="92" r="6" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <path d="M70 110c2-9 22-9 24 0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <rect x="110" y="82" width="74" height="10" rx="3" fill="#000" /><rect x="110" y="98" width="94" height="5" rx="2" fill="#4A4550" /><rect x="110" y="108" width="70" height="5" rx="2" fill="#4A4550" />
+  <rect x="56" y="126" width="56" height="38" rx="6" fill="#E6F2FF" stroke="#000" stroke-width="1.2"/><rect x="120" y="126" width="56" height="38" rx="6" fill="#7D39EB" stroke="#000" stroke-width="1.2"/><rect x="184" y="126" width="52" height="38" rx="6" fill="#F7F6FA" stroke="#000" stroke-width="1.2"/>
+  <rect x="270" y="82" width="70" height="126" rx="14" fill="#000" opacity="0.12"/><rect x="266" y="78" width="70" height="126" rx="14" fill="#000" stroke="#000" stroke-width="2"/><rect x="274" y="90" width="54" height="102" rx="8" fill="#fff" />
+  <rect x="280" y="100" width="42" height="30" rx="5" fill="#E6F2FF" stroke="#000" stroke-width="1"/><rect x="280" y="138" width="42" height="8" rx="2" fill="#000" /><rect x="280" y="152" width="30" height="6" rx="2" fill="#4A4550" /><rect x="280" y="168" width="42" height="14" rx="5" fill="#7D39EB" stroke="#000" stroke-width="1"/>
+
+</svg>

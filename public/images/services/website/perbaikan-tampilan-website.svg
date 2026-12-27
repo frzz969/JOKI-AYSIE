@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+  <defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}.m{font:700 10px monospace;fill:#000}</style></defs>
+
+  <rect x="20" y="26" width="320" height="168" rx="22" fill="#E6F2FF"/>
+  <rect x="42" y="56" width="124" height="116" rx="10" fill="#000" opacity="0.12"/><rect x="38" y="52" width="124" height="116" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="38" y="52" width="124" height="18" rx="10" fill="#F7F6FA"/><rect x="38" y="62" width="124" height="8" fill="#F7F6FA"/>
+  <text x="100" y="64" text-anchor="middle" class="s" fill="#4A4550">Sebelum</text>
+  <rect x="48" y="82" width="40" height="10" rx="2" fill="#4A4550" /><rect x="100" y="78" width="50" height="18" rx="2" fill="#4A4550" /><rect x="48" y="104" width="100" height="6" rx="2" fill="#d8d8d8" /><rect x="48" y="116" width="70" height="6" rx="2" fill="#d8d8d8" /><rect x="76" y="136" width="20" height="18" rx="2" fill="#d8d8d8" />
+  <circle cx="144" cy="146" r="14" fill="#fff" stroke="#000" stroke-width="1.8"/>
+  <text x="144" y="150" text-anchor="middle" class="t" fill="#7D39EB">!</text>
+  <path d="M172 110h18" stroke="#000" stroke-width="2.5" stroke-linecap="round"/><path d="M184 103l8 7-8 7" stroke="#000" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <rect x="202" y="56" width="124" height="116" rx="10" fill="#000" opacity="0.12"/><rect x="198" y="52" width="124" height="116" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="198" y="52" width="124" height="18" rx="10" fill="#000"/><rect x="198" y="62" width="124" height="8" fill="#000"/>
+  <text x="260" y="64" text-anchor="middle" class="s" fill="#C6FF33">Sesudah</text>
+  <rect x="210" y="82" width="60" height="10" rx="3" fill="#000" /><rect x="210" y="98" width="84" height="5" rx="2" fill="#4A4550" /><rect x="210" y="112" width="44" height="20" rx="6" fill="#7D39EB" stroke="#000" stroke-width="1.2"/><rect x="278" y="82" width="32" height="52" rx="6" fill="#C6FF33" stroke="#000" stroke-width="1.2"/>
+  <circle cx="304" cy="146" r="14" fill="#C6FF33" stroke="#000" stroke-width="1.8"/>
+  <path d="M298 146l4 4 8-10" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+<defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}</style></defs>
+
+  <rect x="20" y="24" width="320" height="172" rx="20" fill="#FFF7E0"/>
+  <rect x="40" y="40" width="110" height="130" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="56" y="58" class="t">RAW</text>
+  <rect x="50" y="68" width="90" height="8" rx="2" fill="#4A4550"/>
+  <rect x="50" y="82" width="70" height="8" rx="2" fill="#4A4550"/>
+  <rect x="50" y="96" width="80" height="8" rx="2" fill="#4A4550"/>
+  <rect x="50" y="110" width="60" height="8" rx="2" fill="#4A4550"/>
+  <rect x="50" y="124" width="90" height="8" rx="2" fill="#4A4550"/>
+  <line x1="160" y1="105" x2="185" y2="105" stroke="#000" stroke-width="2"/>
+  <polygon points="185,97 200,105 185,113" fill="#000"/>
+  <rect x="200" y="40" width="120" height="130" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+  <text x="216" y="58" class="t">RINGKAS</text>
+  <rect x="216" y="68" width="88" height="8" rx="2" fill="#000"/>
+  <rect x="216" y="82" width="60" height="8" rx="2" fill="#4A4550"/>
+  <rect x="216" y="96" width="76" height="8" rx="2" fill="#4A4550"/>
+  <rect x="216" y="110" width="44" height="8" rx="2" fill="#4A4550"/>
+  <rect x="216" y="124" width="88" height="8" rx="2" fill="#4A4550"/>
+
+</svg>

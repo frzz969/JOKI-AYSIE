@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+<defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}</style></defs>
+
+  <rect x="20" y="24" width="320" height="172" rx="20" fill="#FFF7E0"/>
+  <rect x="40" y="40" width="200" height="130" rx="14" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="40" y="40" width="200" height="22" rx="10" fill="#7D39EB"/>
+  <text x="60" y="55" class="t">FORMULIR DAFTAR</text>
+  <rect x="56" y="66" width="120" height="12" rx="3" fill="#000"/>
+  <rect x="56" y="84" width="160" height="12" rx="3" fill="#4A4550"/>
+  <rect x="56" y="102" width="160" height="12" rx="3" fill="#4A4550"/>
+  <rect x="56" y="120" width="120" height="12" rx="3" fill="#4A4550"/>
+  <rect x="232" y="56" width="52" height="24" rx="8" fill="#000"/>
+  <text x="258" y="70" class="w" text-anchor="middle">Kirim</text>
+  <rect x="260" y="40" width="60" height="130" rx="12" fill="#C6FF33" stroke="#000" stroke-width="2"/>
+  <rect x="270" y="56" width="40" height="10" rx="2" fill="#000"/>
+  <rect x="270" y="70" width="28" height="10" rx="2" fill="#000"/>
+  <rect x="270" y="84" width="32" height="10" rx="2" fill="#000"/>
+  <rect x="270" y="98" width="24" height="10" rx="2" fill="#000"/>
+  <rect x="270" y="142" width="26" height="10" rx="2" fill="#4A4550"/>
+  <rect x="270" y="154" width="26" height="10" rx="2" fill="#4A4550"/>
+  <rect x="270" y="166" width="26" height="10" rx="2" fill="#4A4550"/>
+
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+  <defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}.m{font:700 10px monospace;fill:#000}</style></defs>
+
+  <rect x="18" y="24" width="200" height="172" rx="20" fill="#F0FAD2"/>
+  <circle cx="308" cy="46" r="5" fill="#7D39EB"/><circle cx="46" cy="188" r="4" fill="#C6FF33"/>
+  <rect x="38" y="42" width="210" height="132" rx="10" fill="#000" opacity="0.12"/><rect x="34" y="38" width="210" height="132" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="34" y="38" width="210" height="88" rx="10" fill="#7D39EB"/><rect x="34" y="116" width="210" height="10" fill="#7D39EB"/>
+  <circle cx="139" cy="82" r="22" fill="#C6FF33" stroke="#000" stroke-width="2"/>
+  <polygon points="134,73 150,82 134,91" fill="#000"/>
+  <rect x="48" y="140" width="78" height="14" rx="4" fill="#EFE7FF" stroke="#000" stroke-width="1.2"/><rect x="132" y="140" width="56" height="14" rx="4" fill="#C6FF33" stroke="#000" stroke-width="1.2"/><rect x="194" y="140" width="36" height="14" rx="4" fill="#F7F6FA" stroke="#000" stroke-width="1.2"/>
+  <rect x="48" y="160" width="182" height="16" rx="4" fill="#F7F6FA" stroke="#000" stroke-width="1.2"/>
+  <path d="M60 168h20l4-6 6 12 6-10 6 8 8-12 6 10 8-6 8 8h30" stroke="#7D39EB" stroke-width="1.6" fill="none"/>
+  <line x1="118" y1="134" x2="118" y2="184" stroke="#7D39EB" stroke-width="2.5"/>
+  <polygon points="112,132 124,132 118,142" fill="#7D39EB"/>
+  <rect x="266" y="74" width="76" height="120" rx="12" fill="#000" opacity="0.12"/><rect x="262" y="70" width="76" height="120" rx="12" fill="#000" stroke="#000" stroke-width="2"/>
+  <rect x="270" y="82" width="60" height="96" rx="8" fill="#fff" /> <text x="300" y="102" text-anchor="middle" class="s" fill="#7D39EB">CUT</text>
+  <rect x="278" y="110" width="44" height="10" rx="3" fill="#C6FF33" stroke="#000" stroke-width="1"/><rect x="278" y="126" width="44" height="10" rx="3" fill="#EFE7FF" stroke="#000" stroke-width="1"/><rect x="278" y="142" width="28" height="10" rx="3" fill="#F0FAD2" stroke="#000" stroke-width="1"/>
+  <rect x="286" y="160" width="28" height="10" rx="5" fill="#7D39EB" /><text x="300" y="168" text-anchor="middle" class="w" >GO</text>
+
+</svg>

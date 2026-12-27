@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" fill="none">
+  <defs><style>.t{font:700 11px Arial,Helvetica,sans-serif;fill:#000}.s{font:600 9px Arial,Helvetica,sans-serif;fill:#4A4550}.w{font:700 10px Arial,Helvetica,sans-serif;fill:#fff}.m{font:700 10px monospace;fill:#000}</style></defs>
+
+  <rect x="20" y="26" width="190" height="168" rx="22" fill="#E6F2FF"/>
+  <circle cx="320" cy="170" r="5" fill="#C6FF33"/>
+  <rect x="48" y="46" width="228" height="146" rx="10" fill="#000" opacity="0.12"/><rect x="44" y="42" width="228" height="146" rx="10" fill="#fff" stroke="#000" stroke-width="2"/>
+  <rect x="44" y="42" width="228" height="26" rx="10" fill="#7D39EB"/><rect x="44" y="58" width="228" height="10" fill="#7D39EB"/>
+  <circle cx="68" cy="55" r="9" fill="#C6FF33" stroke="#000" stroke-width="1.2"/>
+  <text x="68" y="58" text-anchor="middle" class="t" >O</text>
+  <text x="86" y="59"  class="w" >Organisasi</text>
+  <rect x="60" y="84" width="90" height="56" rx="8" fill="#E6F2FF" stroke="#000" stroke-width="1.5"/><text x="105" y="100" text-anchor="middle" class="s" fill="#7D39EB">Kegiatan</text><rect x="72" y="108" width="66" height="5" rx="2" fill="#4A4550" /><rect x="72" y="118" width="50" height="5" rx="2" fill="#4A4550" /><rect x="72" y="128" width="34" height="8" rx="4" fill="#C6FF33" stroke="#000" stroke-width="1"/>
+  <rect x="160" y="84" width="96" height="56" rx="8" fill="#F7F6FA" stroke="#000" stroke-width="1.5"/><text x="208" y="100" text-anchor="middle" class="s" fill="#7D39EB">Pengumuman</text><rect x="172" y="108" width="72" height="5" rx="2" fill="#4A4550" /><rect x="172" y="118" width="60" height="5" rx="2" fill="#4A4550" /><rect x="172" y="128" width="50" height="5" rx="2" fill="#4A4550" />
+  <rect x="60" y="150" width="196" height="26" rx="8" fill="#C6FF33" stroke="#000" stroke-width="1.2"/>
+  <circle cx="84" cy="163" r="8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <circle cx="104" cy="163" r="8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <circle cx="124" cy="163" r="8" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <text x="180" y="167" text-anchor="middle" class="s" >Tim dan anggota</text>
+
+</svg>
