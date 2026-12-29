@@ -72,7 +72,7 @@ function SheetsMockup() {
         "bg-surface-subtle",
         "bg-accent",
       ].map((cellClass, index) => (
-        <div key={index} className={cn("h-6 rounded-sm border border-ink/40", cellClass)} />
+        <div key={index} className={`h-6 rounded-sm border border-ink/40 ${cellClass}`} />
       ))}
     </div>
   );
